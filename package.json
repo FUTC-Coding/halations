@@ -43,6 +43,8 @@
     "terser": "5.51.3",
     "body-parser": "1.20.9",
     "ws": "8.23.0",
-    "css-what": "8.1.0"
+    "css-what": "8.1.0",
+    "domutils": "4.1.0",
+    "postcss-selector-parser": "7.1.8"
   }
 }
